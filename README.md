@@ -2,7 +2,7 @@
 
 # Hi 👋, I'm Karan Evangeline
 
-### 🎓 AI Researcher | Healthcare AI | Explainable AI | Deep Learning | Future PhD Scholar 🇬🇧
+### 🎓 AI Researcher | Healthcare AI | Explainable AI | Deep Learning | Medical Imaging
 
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=26&duration=3500&pause=1000&color=3B82F6&center=true&vCenter=true&width=850&lines=M.Sc.+Artificial+Intelligence+%26+Data+Analytics;AI+Researcher+%7C+Healthcare+AI;Explainable+AI+%7C+Deep+Learning;Computer+Vision+Researcher;Future+PhD+Researcher+in+UK" />
 
@@ -18,7 +18,6 @@
 
 🎓 Master's student in **Artificial Intelligence & Data Analytics**
 
-🏆 University Rank Holder (CGPA: 10.0)
 
 🧠 Passionate about
 
@@ -35,9 +34,7 @@
 
 🔬 Maternal Health Risk Prediction using FT-Transformer
 
-🌍 Goal
 
-> Pursue a fully funded PhD in Artificial Intelligence in the UK and contribute to AI-driven healthcare innovations.
 
 ---
 
@@ -45,7 +42,7 @@
 
 <p align="center">
 
-<a href="https://linkedin.com/in/YOUR-LINKEDIN">
+<a href="https://www.linkedin.com/in/karan-evangeline-s-344396296/">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
 </a>
 
@@ -53,7 +50,7 @@
 <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me"/>
 </a>
 
-<a href="mailto:YOURMAIL@gmail.com">
+<a href="mailto:evangelinekaran@gmail.com">
 <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail"/>
 </a>
 
@@ -156,45 +153,12 @@ Python • Pandas • Matplotlib
 
 ---
 
-# 📈 GitHub Analytics
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOURUSERNAME&show_icons=true&theme=tokyonight"/>
-
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=YOURUSERNAME&theme=tokyonight"/>
-
-</p>
 
 ---
 
-<p align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOURUSERNAME&layout=compact&theme=tokyonight"/>
 
-</p>
 
----
-
-# 🏆 GitHub Trophies
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=YOURUSERNAME&theme=tokyonight&row=1&column=7"/>
-
-</p>
-
----
-
-# 📊 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOURUSERNAME&theme=tokyo-night"/>
-
-</p>
-
----
 
 # ⚡ Current Focus
 
@@ -206,16 +170,12 @@ Python • Pandas • Matplotlib
 
 ✅ Medical Image Analysis
 
-✅ Research Publications
 
-✅ PhD Applications (UK)
 
 ---
 
 # 🎯 2026 Goals
 
-- 📄 Publish multiple research papers
-- 🎓 Secure a fully funded PhD
 - 🤖 Build impactful Healthcare AI projects
 - 🌍 Contribute to open-source AI
 - 🧠 Learn Large Language Models (LLMs)
