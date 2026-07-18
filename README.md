@@ -10,7 +10,7 @@
 
 ### 🎓 AI Researcher | Healthcare AI | Explainable AI | Deep Learning | Medical Imaging
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=24&duration=3500&pause=1200&color=7B2FF7&center=true&vCenter=true&width=900&lines=Healthcare+AI+Researcher;Medical+Image+Analysis;Explainable+Artificial+Intelligence;Computer+Vision;Deep+Learning;Transformer+Models"/>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=24&duration=3500&pause=1200&color=7B2FF7&center=true&vCenter=true&width=900&lines=Aspiring+Healthcare+AI+Researcher;Medical+Image+Analysis;Explainable+Artificial+Intelligence;Computer+Vision;Deep+Learning;Transformer+Models"/>
 
 </div>
 
