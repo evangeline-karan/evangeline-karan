@@ -4,7 +4,7 @@
 
 ### 🎓 AI Researcher | Healthcare AI | Explainable AI | Deep Learning | Medical Imaging
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=26&duration=3500&pause=1000&color=3B82F6&center=true&vCenter=true&width=850&lines=M.Sc.+Artificial+Intelligence+%26+Data+Analytics;AI+Researcher+%7C+Healthcare+AI;Explainable+AI+%7C+Deep+Learning;Computer+Vision+Researcher;Future+PhD+Researcher+in+UK" />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=26&duration=3500&pause=1000&color=3B82F6&center=true&vCenter=true&width=850&lines=M.Sc.+Artificial+Intelligence+%26+Data+Analytics;AI+Researcher+%7C+Healthcare+AI;Explainable+AI+%7C+Deep+Learning;Computer+Vision+Researcher" />
 
 <p align="center">
 <img src="https://komarev.com/ghpvc/?username=YOURUSERNAME&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
