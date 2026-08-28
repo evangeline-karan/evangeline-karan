@@ -69,6 +69,10 @@
 <img src="https://img.shields.io/badge/Portfolio-00D4FF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
+<a href="https://karanevangeline.netlify.app/">
+<img src="https://img.shields.io/badge/Portfolio-00D4FF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+
 </p>
 
 ---
