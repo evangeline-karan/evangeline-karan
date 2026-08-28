@@ -65,7 +65,7 @@
 <img src="https://img.shields.io/badge/Gmail-7B2FF7?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<a href="YOUR_PORTFOLIO">
+<a href="https://YOUR-GITHUB-USERNAME.github.io/karan-evangeline-portfolio/">
 <img src="https://img.shields.io/badge/Portfolio-00D4FF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
